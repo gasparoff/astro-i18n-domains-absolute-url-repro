@@ -1,0 +1,16 @@
+---
+import { getAbsoluteLocaleUrl } from 'astro:i18n';
+---
+
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<title>i18n domains repro</title>
+	</head>
+	<body>
+		<p id="demo">{getAbsoluteLocaleUrl('de', 'demo')}</p>
+		<p id="design">{getAbsoluteLocaleUrl('de', 'design/logo')}</p>
+		<p id="about">{getAbsoluteLocaleUrl('de', 'about')}</p>
+		<p id="en">{getAbsoluteLocaleUrl('en', 'demo')}</p>
+	</body>
+</html>
